@@ -9,7 +9,7 @@ Sou um profissional em transição de carreira, com sólida experiência em aná
 
 💼 Sobre mim
 🦷 Formação original em Odontologia, com mais de 10 anos de experiência em interpretação de dados clínicos e otimização de processos.
-📊 Em formação como Cientista de Dados, com domínio crescente em Python, Pandas, NumPy, Scikit-learn, SQL e Power BI.
+📊 Como Cientista de Dados, com domínio crescente em Python, Pandas, NumPy, Scikit-learn, SQL e Power BI.
 🔍 Interesse em modelagem preditiva, análise exploratória e visualização de dados.
 💡 Habilidade comprovada em resolver problemas complexos, comunicar resultados técnicos e trabalhar em equipes multidisciplinares.
 
